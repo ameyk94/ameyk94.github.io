@@ -1,4 +1,3 @@
- 
 <!DOCTYPE html>
 <html lang="en">
 
@@ -12,9 +11,9 @@
     Amey Prithviraj Karpe | Personal Portfolio Website.
   </title>
 
-  <meta name="description" content="Personal Portfolio Website.">
+  <meta name="description" content="Amey Karpe: data analyst and data scientist in Toronto. Projects in machine learning, recommender systems and automation.">
   <!-- Add some coding keywords below, Ex: (React, CSS etc) -->
-  <meta name="keywords" content="Put your name, skills and some coding keywords" />
+  <meta name="keywords" content="Amey Karpe, data analyst, data science, Python, SQL, machine learning, Toronto" />
   <link rel="stylesheet" href="index.css" />
 </head>
 
@@ -27,7 +26,6 @@
       <nav class="nav" role="navigation">
         <ul class="nav__items">
           <li class="nav__item"><a href="#Projects" class="nav__link">Projects</a></li>
-          <li class="nav__item"><a href="#clients" class="nav__link">Clients</a></li>
           <li class="nav__item">
             <a href="#about" class="nav__link">About</a>
           </li>
@@ -46,7 +44,7 @@
         <!-- Put a small paragraph about yourself -->
         <p>Chemical Engineer, Data Analyst and Project Manager with 4+ years of professional experience in a B2B SaaS company.
             Based in Toronto, Canada. 
-            Python, SQL, R, PowerBI and LookerStudio.</p>
+            Python, SQL, R, Power BI, Looker Studio, and machine learning with PyTorch and Hugging Face.</p>
             
                                                         
         <a href="#contact" class="btn btn--pink">Get in touch</a>
@@ -62,108 +60,61 @@
       <div class="row">
         <h2>My Projects</h2>
         <div class="work__boxes">
-
-          <!-- Each div with the work__box class is a project. -->
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Music Taste Engine <small>(in progress)</small></h3>
+              <p>
+                A music recommender built from the raw audio of my 38,000-track library rather than a vendor API. CLAP tags every track with zero-shot genres, a Matryoshka text model (nomic-embed v1.5) embeds its metadata, and taste labels come from 85,000 Spotify streams (2016&ndash;2026), weighted by play time, recency and skips.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>PyTorch</li>
+                <li>Hugging Face</li>
+                <li>SQLite</li>
+                <li>pandas</li>
+              </ul>
+              <div class="work__links">
+              </div>
+            </div>
+          </div>
 
           <div class="work__box">
             <div class="work__text">
-              <h3>Portfolio Template</h3>
+              <h3>Job Scout</h3>
               <p>
-                A free Open Source Portfolio for anyone to use for free.
+                A daily job-fit scanner running on my home server. It pulls postings from job APIs, filters them by seniority and location, scores fit against my profile with an LLM, and sends a ranked digest to Telegram and email.
               </p>
               <ul class="work__list">
-                <li>HTML</li>
-                <li>SCSS</li>
-                <li>JavaScript</li>
-                <li>Parcel</li>
+                <li>Python</li>
+                <li>LLMs</li>
+                <li>SQLite</li>
+                <li>systemd</li>
+                <li>GitHub Actions</li>
               </ul>
-
               <div class="work__links">
-                <a href="https://github.com/ameyk94" target="_blank" class="link__text">
-                  Visit Site <span>&rarr;</span>
-                </a>
-                <a href="https://github.com/ameyk94" title="View Source Code" target="_blank">
+                <a href="https://github.com/ameyk94/Job-Agent" title="View Source Code" target="_blank" rel="noopener">
                   <img src="./images/github.svg" class="work__code" alt="GitHub">
                 </a>
               </div>
             </div>
-            <div class="work__image-box">
-              <img src="./images/project-1.png" class="work__image" alt="Project 1" />
-            </div>
           </div>
 
           <div class="work__box">
             <div class="work__text">
-              <h3>Calculator</h3>
+              <h3>Iron Redline</h3>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod,
-                eius.
+                A 3D motorcycle combat racer in Godot 4 with procedurally generated road tracks, traffic and signalled intersections, rival AI and a day/night sky, covered by 783 automated tests.
               </p>
               <ul class="work__list">
-                <li>React</li>
-                <li>Next.js</li>
-                <li>Node</li>
-                <li>MongoDB</li>
+                <li>Godot 4</li>
+                <li>GDScript</li>
+                <li>Game AI</li>
+                <li>Procedural generation</li>
               </ul>
-
               <div class="work__links">
-                <a href="#" class="link__text">
-                  Visit Site <span>&rarr;</span>
-                </a>
-                <a href="#">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
-                </a>
               </div>
             </div>
-            <div class="work__image-box">
-              <img src="./images/project-2.png" class="work__image" alt="Project 1" />
-            </div>
           </div>
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>Notificator</h3>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod,
-                eius.
-              </p>
-              <ul class="work__list">
-                <li>React</li>
-                <li>Next.js</li>
-                <li>Node</li>
-                <li>MongoDB</li>
-              </ul>
-
-              <div class="work__links">
-                <a href="#" class="link__text">
-                  Visit Site <span>&rarr;</span>
-                </a>
-                <a href="#">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
-                </a>
-              </div>
-            </div>
-            <div class="work__image-box">
-              <img src="./images/project-3.png" class="work__image" alt="Project 3" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ***** Clients ***** -->
-
-    <section class="client" id="clients">
-      <div class="row">
-        <h2>Clients</h2>
-        <div class="client__logos">
-          <!-- Add logos of the clients or companies you'have worked with. -->
-          <img src="./images/ronjones.png" class="client__logo" alt="Company 2" />
-          <img src="./images/goldengrid.png" class="client__logo" alt="Company 3" />
-          <img src="./images/bullseye.png" class="client__logo" alt="Company 1" />
-          <img src="./images/mighty-furnitures.png" class="client__logo" alt="Company 1" />
-          <img src="./images/fastlane.png" class="client__logo" alt="Company 3" />
-          <img src="./images/chippy.png" class="client__logo" alt="Company 1" />
         </div>
       </div>
     </section>
@@ -182,8 +133,6 @@
               I am passionate about sustainability, and trying to combat climate change through technological innovation.
               My interests include street photography (the header picture is one of mine), cycling, and podcasting (among many other things).
             </p>
-            <!-- Provide a link to your resume -->
-            <a href="#" class="btn">My Resume</a>
           </div>
 
           <div class="about__photo-container">
@@ -228,13 +177,13 @@
           </a>
         </li>
         <li class="footer__social-link-item">
-          <a href=https://www.linkedin.com/in/amey-karpe/">
+          <a href="https://www.linkedin.com/in/amey-karpe/" title="Link to Linkedin Profile">
             <img src="./images/linkedin.svg" title="Link to Linkedin Profile" class="footer__social-image" alt="Linkedin">
           </a>
         </li>
       </ul>
-
-     
+    </div>
+  </footer>
 
   <a href="#top" class="back-to-top" title="Back to Top">
     <img src="./images/arrow-up.svg" alt="Back to Top" class="back-to-top__image"/>

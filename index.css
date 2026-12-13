@@ -617,3 +617,6 @@ body:not(.user-is-tabbing) a:focus {
 .work__box:has(> .work__text:only-child):not(:last-child) { margin-bottom: 10rem; }
 .work__text:only-child .work__list { display: flex; flex-wrap: wrap; gap: 0.8rem 2.4rem; list-style: none; }
 .work__links > a:first-child .work__code { margin-left: 0; }
+.work__group { margin-top: 12rem; }
+.work__sub { opacity: 0.6; font-size: 0.9em; margin-bottom: 1rem; }
+.about__text p + p { margin-top: 1.6rem; }

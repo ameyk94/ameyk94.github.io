@@ -42,9 +42,7 @@
           <span>Amey Prithviraj Karpe</span>
         </h1>
         <!-- Put a small paragraph about yourself -->
-        <p>Chemical Engineer, Data Analyst and Project Manager with 4+ years of professional experience in a B2B SaaS company.
-            Based in Toronto, Canada. 
-            Python, SQL, R, Power BI, Looker Studio, and machine learning with PyTorch and Hugging Face.</p>
+        <p>Data Analyst in Toronto with 6+ years of turning infrastructure data into products and decisions. Master of Management Analytics, Smith School of Business. Python, SQL, R, Power BI, Looker Studio and machine learning.</p>
             
                                                         
         <a href="#contact" class="btn btn--pink">Get in touch</a>
@@ -63,8 +61,9 @@
           <div class="work__box">
             <div class="work__text">
               <h3>Music Taste Engine <small>(in progress)</small></h3>
+              <p class="work__sub">Personal project</p>
               <p>
-                A music recommender built from the raw audio of my 38,000-track library rather than a vendor API. CLAP tags every track with zero-shot genres, a Matryoshka text model (nomic-embed v1.5) embeds its metadata, and taste labels come from 85,000 Spotify streams (2016&ndash;2026), weighted by play time, recency and skips.
+                A music recommender built from the raw audio of my 38,000-track library rather than a vendor API. CLAP tags every track with zero-shot genres, a Matryoshka text embedding model embeds its metadata, and taste labels come from 85,000 Spotify streams (2016&ndash;2026), weighted by play time, recency and skips.
               </p>
               <ul class="work__list">
                 <li>Python</li>
@@ -73,14 +72,13 @@
                 <li>SQLite</li>
                 <li>pandas</li>
               </ul>
-              <div class="work__links">
-              </div>
             </div>
           </div>
 
           <div class="work__box">
             <div class="work__text">
               <h3>Job Scout</h3>
+              <p class="work__sub">Personal project</p>
               <p>
                 A daily job-fit scanner running on my home server. It pulls postings from job APIs, filters them by seniority and location, scores fit against my profile with an LLM, and sends a ranked digest to Telegram and email.
               </p>
@@ -102,6 +100,7 @@
           <div class="work__box">
             <div class="work__text">
               <h3>Iron Redline</h3>
+              <p class="work__sub">Personal project</p>
               <p>
                 A 3D motorcycle combat racer in Godot 4 with procedurally generated road tracks, traffic and signalled intersections, rival AI and a day/night sky, covered by 783 automated tests.
               </p>
@@ -111,8 +110,134 @@
                 <li>Game AI</li>
                 <li>Procedural generation</li>
               </ul>
-              <div class="work__links">
-              </div>
+            </div>
+          </div>
+        </div>
+        <h2 class="work__group">Academic &amp; Product Projects</h2>
+        <div class="work__boxes">
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Hotel Customer Churn Prediction</h3>
+              <p class="work__sub">Queen's University &middot; Machine Learning &amp; AI</p>
+              <p>
+                An end-to-end churn classifier for 6,954 hotel guests, with 30 engineered features. I compared six model families with stratified cross-validation, then tuned CatBoost with Optuna, reaching 0.875 F1 on the Kaggle leaderboard (0.854 in CV). A confusion-matrix review found 293 missed retention opportunities and 225 likely wasted outreach contacts.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>scikit-learn</li>
+                <li>CatBoost</li>
+                <li>Optuna</li>
+                <li>XGBoost</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Call Center Workforce Scheduling</h3>
+              <p class="work__sub">Queen's University &middot; Analytical Decision Making</p>
+              <p>
+                A binary linear program that schedules 7 agents across 10 shifts while meeting every staffing, skill, seniority and labour-policy rule. It cut schedule creation from 2&ndash;3 hours a week to under 5 minutes and held labour cost at $6,200 a week at 70% demand coverage.
+              </p>
+              <ul class="work__list">
+                <li>Linear programming</li>
+                <li>Excel Solver</li>
+                <li>Optimization</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>GlobeStay Marketing Mix Model</h3>
+              <p class="work__sub">Queen's University &middot; Marketing Analytics</p>
+              <p>
+                A marketing-mix model over a 590-week panel covering the U.S., U.K. and German markets. It isolated the marginal return on more than $10M a year of ad spend, measured ROAS by channel, seasonality and competitor effects, and recommended shifting budget toward high-conversion performance channels.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>pandas</li>
+                <li>statsmodels</li>
+                <li>Regression</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Quantitative Investment Strategy</h3>
+              <p class="work__sub">Queen's University &middot; Analytics for Financial Markets</p>
+              <p>
+                A multi-factor stock strategy for the IT and communications sector, built on more than 110,000 time-series observations and 75 fundamental indicators. Backtested against the S&amp;P 500, it returned 9.35% out of sample in Q1 2024.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>pandas</li>
+                <li>scikit-learn</li>
+                <li>Backtesting</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Film Revenue Prediction</h3>
+              <p class="work__sub">Queen's University &middot; Predictive Modelling</p>
+              <p>
+                An interpretable OLS model of box-office revenue built from more than 50,000 films and 100,000 crew members, with log transforms and dummy encoding. It reached an R&sup2; of 0.63.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>statsmodels</li>
+                <li>scikit-learn</li>
+                <li>Matplotlib</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Modern Analytics Architecture</h3>
+              <p class="work__sub">Queen's University &middot; Analytics Project Management</p>
+              <p>
+                A reference framework covering ingestion, storage, governed metrics, BI and AI-driven decisions. It weighs batch against streaming, ETL against ELT, and warehouse against lakehouse, proposes a governed semantic layer and a data-risk framework, and applies both to Starbucks.
+              </p>
+              <ul class="work__list">
+                <li>Data architecture</li>
+                <li>Governance</li>
+                <li>ETL/ELT</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Loyalty Program Product Strategy</h3>
+              <p class="work__sub">Product School &middot; Product Manager Certification</p>
+              <p>
+                A loyalty-program concept for a travel marketplace, covering user research, journey mapping, MVP scope prioritized with MoSCoW and impact-effort analysis, user stories, a phased roadmap, and post-launch metrics for repeat bookings, retention and referrals.
+              </p>
+              <ul class="work__list">
+                <li>Product strategy</li>
+                <li>Roadmapping</li>
+                <li>Agile</li>
+                <li>Metrics</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Bifurcation Analysis of Autocatalytic CSTRs</h3>
+              <p class="work__sub">Undergraduate thesis &middot; VIT University</p>
+              <p>
+                Simulated continuous stirred-tank reactors with MATCONT in MATLAB to map stability states for process safety.
+              </p>
+              <ul class="work__list">
+                <li>MATLAB</li>
+                <li>MATCONT</li>
+                <li>Numerical methods</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -128,10 +253,10 @@
           <div class="about__text">
             <!-- Replace the below paragraph with info about yourself -->
             <p>
-              Hi! I am a Data Analyst with 4+ years of full-time experience at a fast-growing SaaS startup at the intersection of public infrastructure, sustainability and Big Data. 
-              I moved to Toronto, Canada in 2017 from Goa, India and have a Masters Degree in Chemical Engineering from the University of Toronto. Coming from a business family, I have first-hand experience helping businesses achieve operational efficiencies and growth through actionable insights gained from data analytics.
-              I am passionate about sustainability, and trying to combat climate change through technological innovation.
-              My interests include street photography (the header picture is one of mine), cycling, and podcasting (among many other things).
+              I'm a Data Analyst at KenWave Solutions, where I analyze vibroacoustic data from municipal water mains to help cities find deteriorating pipes without digging them up. Before that, I spent five years at Citylitics (formerly WatrHub), moving from intelligence support to Data Analyst. There I managed three data product lines and a team of 8+ contract analysts, and supported $5M+ in ARR.
+            </p>
+            <p>
+              I hold a Master of Management Analytics from Smith School of Business at Queen's University (CGPA 4.09/4.30) and a Master of Engineering in Chemical Engineering from the University of Toronto. I moved to Toronto from Goa, India in 2017. I care about sustainability and infrastructure. Outside work I do street photography (the header photo is mine), cycling and podcasting.
             </p>
           </div>
 
